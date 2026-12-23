@@ -71,7 +71,12 @@ A project focused on turning scattered project activity into a useful handover w
 - ⚙️ Backend: Python & FastAPI
 - 🌐 Frontend: Vite, TypeScript & Tailwind CSS
 
-[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umangjangra-27/RelayPoint)
+<p align="center">
+  <a href="https://github.com/umangjangra-27/RelayPoint">
+    <img src="https://img.shields.io/badge/VIEW_RELAYPOINT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View RelayPoint Repository"/>
+  </a>
+</p>
+
 
 ### 🤖 BizPilot AI
 **AI-Powered Business Assistant**
@@ -82,6 +87,12 @@ An AI business assistant concept designed to help users organize workflows, expl
 - ⚛️ React & TypeScript
 - 🐍 FastAPI backend
 - 🗄️ Supabase database
+  <p align="center">
+  <a href="https://github.com/umangjangra-27/BizPilot-AI">
+    <img src="https://img.shields.io/badge/VIEW_BIZPILOT_AI-00D9FF?style=for-the-badge&logo=github&logoColor=080B1A" alt="View BizPilot AI Repository"/>
+  </a>
+</p>
+
 
 ### 🌌 3D Animated Portfolio
 **Interactive Personal Portfolio**
@@ -91,6 +102,11 @@ A creative portfolio exploring 3D elements, animated interfaces, and modern web 
 - ⚛️ React & TypeScript
 - 🎨 Three.js & React Three Fiber
 - ✨ 3D animations and interactive design
+  <p align="center">
+  <a href="https://github.com/umangjangra-27/umang-3d-portfolio">
+    <img src="https://img.shields.io/badge/VIEW_3D_PORTFOLIO-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View 3D Portfolio Repository"/>
+  </a>
+</p>
 
 ---
 
