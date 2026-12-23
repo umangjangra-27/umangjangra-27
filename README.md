@@ -1,12 +1,19 @@
 <!-- Animated Neon Banner -->
 <!-- PREMIUM NEON BLUE & PURPLE BANNER -->
- <p align="center">
+ <!-- <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312E81,100:00D9FF&height=250&section=header&text=UMANG%20JANGRA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML%20%7C%20Innovation&descAlignY=58&descSize=18"
     width="100%"
     alt="Umang Jangra - Neon Blue and Purple Animated Banner"
   />
-</p> 
+</p>  -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312E81,100:00D9FF&height=250&section=header&text=UMANG%20JANGRA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML%20%7C%20Innovation&descAlignY=58&descSize=18"
+    width="100%"
+    alt="Umang Jangra - Animated Banner"
+  />
+</p>
 
 
 <!-- ANIMATED TYPING INTRO -->
