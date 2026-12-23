@@ -1,6 +1,6 @@
 # Hi, I'm Umang Jangra 👋
 
-### B.Tech CSE (AI & ML) Student | Software Engineer | AI/ML Enthusiast
+### B.Tech CSE (AI & ML) Student 
 
 I am a Computer Science student passionate about building intelligent applications, exploring emerging technologies, and solving real-world problems through software engineering.
 
@@ -67,6 +67,8 @@ My goal is to become a skilled Software Engineer, contribute to impactful techno
 🚀 Building innovative software and AI-powered projects
 
 💻 Exploring full-stack engineering and intelligent systems
+
+🎖️ NCC A Certificate Holder
 
 ---
 
