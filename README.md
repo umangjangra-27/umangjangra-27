@@ -45,8 +45,45 @@ I'm passionate about technology, intelligent systems, problem-solving, and build
 ---
 
 ## <img src="https://img.shields.io/badge/TECH%20STACK-7C3AED?style=for-the-badge&labelColor=080B1A"/>
+<h2 align="center">⚡ Tech Stack & Technologies</h2>
 
-<p align="center">
+<!-- <p align="center">
+  <i>Technologies I'm learning and using to build innovative projects</i>
+</p> -->
+
+<!-- SECTION 1: PROGRAMMING LANGUAGES -->
+<details open>
+  <summary><b>💻 Programming Languages</b></summary>
+  <br>
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=light" />
+  </p>
+</details>
+
+<!-- SECTION 2: FRONTEND & BACKEND -->
+<details open>
+  <summary><b>🌐 Frontend & Backend Development</b></summary>
+  <br>
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,react,ts,nodejs,express,fastapi&theme=light" />
+  </p>
+</details>
+
+<!-- SECTION 3: DATABASE & AI -->
+<details open>
+  <summary><b>🧠 Database, AI & Machine Learning</b></summary>
+  <br>
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,mongodb,tensorflow,pytorch&theme=light" />
+  </p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Artificial_Intelligence-Research-8A6CE8?style=for-the-badge&logo=brain&logoColor=white" />
+    <img src="https://img.shields.io/badge/Machine_Learning-Exploring-4C9F70?style=for-the-badge&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/Generative_AI-Learning-5271FF?style=for-the-badge&logo=openai&logoColor=white" />
+  </p>
+</details>
+
+<!-- <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00D9FF?style=for-the-badge&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -56,7 +93,7 @@ I'm passionate about technology, intelligent systems, problem-solving, and build
   <img src="https://img.shields.io/badge/React-00D9FF?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+</p> -->
 
 ---
 
