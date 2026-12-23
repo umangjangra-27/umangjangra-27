@@ -45,7 +45,7 @@ I'm passionate about technology, intelligent systems, problem-solving, and build
 
 - 🎓 Pursuing B.Tech in Computer Science Engineering (AI & ML)
 - 🧠 Exploring Artificial Intelligence and Machine Learning
-- 💻 Learning C++, Data Structures & Algorithms, and Full-Stack Development
+- 💻 Learning C++, Data Structures & Algorithms, and Full-Stack Development and AI-ML Rag pipelines.
 - 🚀 Building innovative projects and strengthening my technical skills
 - 🔬 Interested in AI research, emerging technologies, and intelligent systems
 - 🌍 Aspiring to explore international opportunities in technology and research
