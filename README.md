@@ -1,8 +1,4 @@
-<!-- Animated Neon Banner -->
 
-<p align="center">
-  <img src="./assets/bannerforgithub.png" width="100%" alt="Umang Jangra CSE AI ML Banner">
-</p>
 
 
 <!-- ANIMATED TYPING INTRO -->
