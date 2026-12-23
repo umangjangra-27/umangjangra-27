@@ -1,133 +1,136 @@
+<!-- Animated Neon Banner -->
+<!-- PREMIUM NEON BLUE & PURPLE BANNER -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312E81,100:00D9FF&height=250&section=header&text=UMANG%20JANGRA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML%20%7C%20Innovation&descAlignY=58&descSize=18"
+    width="100%"
+    alt="Umang Jangra - Neon Blue and Purple Animated Banner"
+  />
+</p>
 
+<!-- ANIMATED TYPING INTRO -->
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Artificial+Intelligence+%26+Machine+Learning;Building+Projects+%7C+Learning+%7C+Innovating;Exploring+the+Future+of+Technology"
+    alt="Animated introduction"
+  />
+</p>
 
-\<!-- ================= ANIMATED HEADER ================= -->
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=B.Tech+CSE+Student+%7C+AI+%26+ML;Exploring+Artificial+Intelligence;Building+Projects+%26+Learning+Every+Day;Future+AI+Researcher+%7C+Tech+Innovator" alt="Typing animation"/>
+</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B132B,50:1C3D5A,100:6FA3BF&text=Umang%20Jangra&fontColor=FFFFFF&fontSize=48&fontAlignY=38&animation=fadeIn&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:0B132B,50:1C3D5A,100:6FA3BF\&text=Umang%20Jangra\&fontColor=FFFFFF\&fontSize=48\&fontAlignY=38\&animation=fadeIn\&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML\&descAlignY=58\&descSize=18)" width="100%" alt="Animated Profile Banner"/> \</p>
-
-\<!-- ================= TYPING INTRO ================= -->
-
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=6FA3BF&center=true&vCenter=true&width=750&lines=B.Tech+CSE+Student+%7C+AI+%26+ML;Exploring+Artificial+Intelligence+%26+Innovation;Learning+C%2B%2B+%7C+DSA+%7C+Full+Stack;Building+Projects+%26+Learning+Every+Day;Future+AI+Researcher+%26+Innovator](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2800\&pause=1000\&color=6FA3BF\&center=true\&vCenter=true\&width=750\&lines=B.Tech+CSE+Student+%7C+AI+%26+ML;Exploring+Artificial+Intelligence+%26+Innovation;Learning+C%2B%2B+%7C+DSA+%7C+Full+Stack;Building+Projects+%26+Learning+Every+Day;Future+AI+Researcher+%26+Innovator)" alt="Typing SVG"/>
-\</p>
-
-\<h3 align="center">
-&#x20; \<i>Curious Mind • Creative Builder • Future Innovator\</i>
-\</h3>
-
-\<p align="center">
-&#x20; \<b>Exploring technology, solving problems, and building ideas that matter.\</b>
-\</p>
-
----
-
-\<!-- ================= ABOUT ME ================= -->
-
-## 💫 About Me
-
-- 🎓 First-year **B.Tech Computer Science student**
-- 🤖 Specialization in **Artificial Intelligence & Machine Learning**
-- 💻 Learning programming, software development, and core computer science
-- 🧠 Interested in AI/ML, research, innovation, and emerging technologies
-- 🚀 Building projects to turn ideas into practical solutions
-- 🌍 Aspiring to explore international research and technology opportunities
-- 📈 Focused on continuous learning, problem-solving, and personal growth
+<p align="center">
+  <img src="https://img.shields.io/badge/Student-CSE%20%7C%20AI%20%26%20ML-7C3AED?style=for-the-badge&labelColor=080B1A"/>
+  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20DSA%20%7C%20Full--Stack-00D9FF?style=for-the-badge&labelColor=080B1A"/>
+  <img src="https://komarev.com/ghpvc/?username=umangjangra-27&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
+</p>
 
 ---
 
-\<!-- ================= TECH STACK ================= -->
+## <img src="https://img.shields.io/badge/ABOUT%20ME-00D9FF?style=for-the-badge&labelColor=080B1A"/> 
 
-## 🛠️ Tech Stack & Learning
+Hey! I'm **Umang Jangra**, a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,html,css,js,ts,react,nodejs,express,fastapi,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,html,css,js,ts,react,nodejs,express,fastapi,git,github,vscode\&theme=dark)" alt="Tech Stack"/>
-\</p>
+I'm passionate about technology, intelligent systems, problem-solving, and building projects that turn ideas into practical solutions.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/C-0B132B?style=for-the-badge&logo=c&logoColor=6FA3BF](https://img.shields.io/badge/C-0B132B?style=for-the-badge\&logo=c\&logoColor=6FA3BF)"/>
-&#x20; \<img src="[https://img.shields.io/badge/C++-1C3D5A?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-1C3D5A?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Python-0B132B?style=for-the-badge&logo=python&logoColor=6FA3BF](https://img.shields.io/badge/Python-0B132B?style=for-the-badge\&logo=python\&logoColor=6FA3BF)"/>
-&#x20; \<img src="[https://img.shields.io/badge/AI%20%26%20ML-1C3D5A?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/AI%20%26%20ML-1C3D5A?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/DSA-0B132B?style=for-the-badge&logo=leetcode&logoColor=6FA3BF](https://img.shields.io/badge/DSA-0B132B?style=for-the-badge\&logo=leetcode\&logoColor=6FA3BF)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Full%20Stack-1C3D5A?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/Full%20Stack-1C3D5A?style=for-the-badge\&logo=react\&logoColor=white)"/>
-\</p>
+- 🎓 Pursuing B.Tech in Computer Science Engineering (AI & ML)
+- 🧠 Exploring Artificial Intelligence and Machine Learning
+- 💻 Learning C++, Data Structures & Algorithms, and Full-Stack Development
+- 🚀 Building innovative projects and strengthening my technical skills
+- 🔬 Interested in AI research, emerging technologies, and intelligent systems
+- 🌍 Aspiring to explore international opportunities in technology and research
 
 ---
 
-\<!-- ================= PROJECTS ================= -->
+## <img src="https://img.shields.io/badge/TECH%20STACK-7C3AED?style=for-the-badge&labelColor=080B1A"/>
 
-## 🚀 Featured Projects
-
-### 🔹 RelayPoint
-
-\<p>
-&#x20; \<i>A team knowledge continuity and project handover platform designed to help teams preserve useful project context when a member leaves.\</i>
-\</p>
-
-- 🏆 Hackathon Finalist — **7th Rank**
-- ⚙️ Python • FastAPI • TypeScript • Vite • Tailwind CSS
-
-\<p>
-&#x20; \<a href="[https://github.com/umangjangra-27/RelayPoint](https://github.com/umangjangra-27/RelayPoint)">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW_PROJECT-1C3D5A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-1C3D5A?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
-### 🔹 BizPilot AI
-
-\<p>
-&#x20; \<i>An AI-powered business assistant concept designed to help users manage business tasks and interact with an intelligent chatbot.\</i>
-\</p>
-
-- 🤖 AI chatbot and business-focused assistance
-- ⚙️ React • TypeScript • FastAPI • Supabase • AI APIs
-
-\<p>
-&#x20; \<a href="[https://github.com/umangjangra-27](https://github.com/umangjangra-27)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-0B132B?style=for-the-badge&logo=github&logoColor=6FA3BF](https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-0B132B?style=for-the-badge\&logo=github\&logoColor=6FA3BF)"/>
-&#x20; \</a>
-\</p>
-
-### 🔹 3D Animated Portfolio
-
-\<p>
-&#x20; \<i>A creative portfolio experience featuring interactive 3D elements, animations, and a modern visual design.\</i>
-\</p>
-
-- 🎨 3D web experience and interactive visuals
-- ⚙️ React • TypeScript • Three.js • React Three Fiber
-
-\<p>   \<a href="[https://github.com/umangjangra-27](https://github.com/umangjangra-27)">     \<img src="[https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-1C3D5A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-1C3D5A?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00D9FF?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-00D9FF?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
 ---
 
-\<!-- ================= ACHIEVEMENTS ================= -->
+## <img src="https://img.shields.io/badge/FEATURED%20PROJECTS-00D9FF?style=for-the-badge&labelColor=080B1A"/>
 
-## 🏅 Achievements & Certifications
+### 🚀 RelayPoint
+**Team Knowledge Continuity & Project Handover System**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Hackathon-National%20Finalist%20%7C%207th%20Rank-1C3D5A?style=for-the-badge&logo=hackclub&logoColor=white](https://img.shields.io/badge/Hackathon-National%20Finalist%20%7C%207th%20Rank-1C3D5A?style=for-the-badge\&logo=hackclub\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NCC-A%20Certificate%20Holder-0B132B?style=for-the-badge&logoColor=6FA3BF](https://img.shields.io/badge/NCC-A%20Certificate%20Holder-0B132B?style=for-the-badge\&logoColor=6FA3BF)"/> \</p>
+A project focused on turning scattered project activity into a useful handover when a team member leaves.
+
+- 🏆 Hackathon Finalist — 7th Rank
+- ⚙️ Backend: Python & FastAPI
+- 🌐 Frontend: Vite, TypeScript & Tailwind CSS
+
+[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umangjangra-27/RelayPoint)
+
+### 🤖 BizPilot AI
+**AI-Powered Business Assistant**
+
+An AI business assistant concept designed to help users organize workflows, explore insights, and interact with intelligent assistance.
+
+- 🧠 AI-powered chatbot concept
+- ⚛️ React & TypeScript
+- 🐍 FastAPI backend
+- 🗄️ Supabase database
+
+### 🌌 3D Animated Portfolio
+**Interactive Personal Portfolio**
+
+A creative portfolio exploring 3D elements, animated interfaces, and modern web experiences.
+
+- ⚛️ React & TypeScript
+- 🎨 Three.js & React Three Fiber
+- ✨ 3D animations and interactive design
 
 ---
 
-\<!-- ================= GITHUB STATS ================= -->
+## <img src="https://img.shields.io/badge/ACHIEVEMENTS%20%26%20CERTIFICATIONS-7C3AED?style=for-the-badge&labelColor=080B1A"/>
 
-## 📊 GitHub Analytics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=umangjangra-27&show_icons=true&theme=tokyonight&hide_border=true&title_color=6FA3BF&icon_color=6FA3BF&text_color=FFFFFF&bg_color=0B132B](https://github-readme-stats.vercel.app/api?username=umangjangra-27\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=6FA3BF\&icon_color=6FA3BF\&text_color=FFFFFF\&bg_color=0B132B)" height="165" alt="GitHub Stats"/>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=umangjangra-27&theme=tokyonight&hide_border=true&background=0B132B&ring=6FA3BF&fire=6FA3BF&currStreakLabel=6FA3BF](https://github-readme-streak-stats.herokuapp.com/?user=umangjangra-27\&theme=tokyonight\&hide_border=true\&background=0B132B\&ring=6FA3BF\&fire=6FA3BF\&currStreakLabel=6FA3BF)" height="165" alt="GitHub Streak"/> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=umangjangra-27&layout=compact&theme=tokyonight&hide_border=true&title_color=6FA3BF&bg_color=0B132B](https://github-readme-stats.vercel.app/api/top-langs/?username=umangjangra-27\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=6FA3BF\&bg_color=0B132B)" height="150" alt="Top Languages"/> \</p>
-
----
-
-\<!-- ================= CONNECT ================= -->
-
-## 🌐 Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/umangjangra-27](https://github.com/umangjangra-27)">     \<img src="[https://img.shields.io/badge/GitHub-0B132B?style=for-the-badge&logo=github&logoColor=6FA3BF](https://img.shields.io/badge/GitHub-0B132B?style=for-the-badge\&logo=github\&logoColor=6FA3BF)"/>   \</a>   \<a href="[https://www.linkedin.com/in/umang-jangra-581176416/](https://www.linkedin.com/in/umang-jangra-581176416/)">     \<img src="[https://img.shields.io/badge/LinkedIn-1C3D5A?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-1C3D5A?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HACKATHON-National%20Finalist%20%7C%207th%20Rank-00D9FF?style=for-the-badge&labelColor=080B1A"/>
+  <img src="https://img.shields.io/badge/NCC-A%20Certificate-7C3AED?style=for-the-badge&labelColor=080B1A"/>
+</p>
 
 ---
 
-\<!-- ================= FOOTER ================= -->
+## <img src="https://img.shields.io/badge/GITHUB%20ACTIVITY-00D9FF?style=for-the-badge&labelColor=080B1A"/>
 
-\<p align="center">   \<i>"Dream big. Build consistently. Keep learning."\</i> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=umangjangra-27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D9FF&icon_color=7C3AED&text_color=FFFFFF" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umangjangra-27&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=00D9FF&text_color=FFFFFF" height="165"/>
+</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6FA3BF,50:1C3D5A,100:0B132B&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6FA3BF,50:1C3D5A,100:0B132B\&height=120\&section=footer)" width="100%" alt="Profile Footer"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=umangjangra-27&theme=tokyonight&hide_border=true&background=080B1A&ring=00D9FF&fire=7C3AED&currStreakLabel=00D9FF" width="80%"/>
+</p>
+
+---
+
+## <img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-7C3AED?style=for-the-badge&labelColor=080B1A"/>
+
+<p align="center">
+  <a href="https://github.com/umangjangra-27">
+    <img src="https://img.shields.io/badge/GitHub-080B1A?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+  </a>
+  <a href="https://www.linkedin.com/in/umang-jangra-581176416/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:312E81,100:050816&height=120&section=footer"/>
+</p>
+
+<p align="center">
+  <b>✨ Learning • Building • Innovating ✨</b>
+</p>
