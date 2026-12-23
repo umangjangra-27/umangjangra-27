@@ -109,8 +109,15 @@ A creative portfolio exploring 3D elements, animated interfaces, and modern web 
 </p>
 
 ---
+<h2 align="center">🏆 Achievements & Recognition</h2>
 
-## <img src="https://img.shields.io/badge/ACHIEVEMENTS%20%26%20CERTIFICATIONS-7C3AED?style=for-the-badge&labelColor=080B1A"/>
+<p align="center">
+  🥇 <b>Hackathon Finalist</b> — National Finalist & 7th Rank for RelayPoint<br><br>
+  🎖️ <b>NCC A Certificate Holder</b><br><br>
+  🚀 <b>Project Innovation</b> — Building AI-powered and technology-driven solutions
+</p>
+
+<!-- ## <img src="https://img.shields.io/badge/ACHIEVEMENTS%20%26%20CERTIFICATIONS-7C3AED?style=for-the-badge&labelColor=080B1A"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HACKATHON-National%20Finalist%20%7C%207th%20Rank-00D9FF?style=for-the-badge&labelColor=080B1A"/>
@@ -128,7 +135,7 @@ A creative portfolio exploring 3D elements, animated interfaces, and modern web 
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=umangjangra-27&theme=tokyonight&hide_border=true&background=080B1A&ring=00D9FF&fire=7C3AED&currStreakLabel=00D9FF" width="80%"/>
-</p>
+</p> -->
 
 ---
 
