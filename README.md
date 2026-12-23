@@ -1,11 +1,22 @@
 <!-- Animated Neon Banner -->
 <!-- PREMIUM NEON BLUE & PURPLE BANNER -->
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312E81,100:00D9FF&height=250&section=header&text=UMANG%20JANGRA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML%20%7C%20Innovation&descAlignY=58&descSize=18"
     width="100%"
     alt="Umang Jangra - Neon Blue and Purple Animated Banner"
   />
+</p> -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Umang%20Jangra&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML&descAlignY=60&descSize=18"
+    width="100%"
+    alt="Umang Jangra - Animated Profile Banner"
+  />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Building+Projects+%7C+Learning;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Technology" alt="Animated Typing Intro" />
 </p>
 
 <!-- ANIMATED TYPING INTRO -->
